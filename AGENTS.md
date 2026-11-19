@@ -23,8 +23,11 @@ Each file below is authoritative for a slice of the repo. Read them; don't re-de
 | Writing TypeScript code that ships | This SDK (`@zapier/zapier-sdk`) |
 | Tool-calling inside an MCP client (Cursor, Claude Desktop, Codex) | [Zapier MCP](https://github.com/zapier/zapier-mcp) |
 | One-off terminal command | `npx zapier-sdk` |
+| Writing a durable workflow (`defineDurable`) | [`@zapier/zapier-durable`](https://www.npmjs.com/package/@zapier/zapier-durable), MIT-licensed source at [github.com/zapier/durable](https://github.com/zapier/durable) |
 
 Building both shipped code and ad-hoc agent tool use? Combine: SDK for code paths, MCP for ad-hoc.
+
+Writing a durable workflow? Read the `defineDurable` source at [github.com/zapier/durable](https://github.com/zapier/durable) instead of guessing from the npm bundle. It runs locally with the memory and filesystem adapters, so you can try a workflow before it touches Zapier.
 
 ## Setup
 
