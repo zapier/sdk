@@ -32,6 +32,7 @@ For the broader Zapier developer docs index (MCP, embedding, integration builder
 - [`@zapier/zapier-sdk`](https://www.npmjs.com/package/@zapier/zapier-sdk): the runtime SDK.
 - [`@zapier/zapier-sdk-cli`](https://www.npmjs.com/package/@zapier/zapier-sdk-cli): the CLI companion.
 - [`@zapier/zapier-sdk-core`](https://www.npmjs.com/package/@zapier/zapier-sdk-core): shared core types.
+- [`@zapier/zapier-durable`](https://www.npmjs.com/package/@zapier/zapier-durable): `defineDurable`, the durable workflow runtime inside every Zapier workflow. MIT-licensed source at [github.com/zapier/durable](https://github.com/zapier/durable). Runs locally with the memory and filesystem adapters.
 
 ## Optional
 
